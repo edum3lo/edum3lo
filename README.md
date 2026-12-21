@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://portfolio-eduardo-melo.vercel.app/"><img src="https://img.shields.io/badge/ACESSAR%20PORTF%C3%93LIO-FF334B?style=for-the-badge" height="44" alt="Acessar meu portfólio" /></a>
+  <a href="https://portfolio-eduardo-melo.vercel.app/"><img src="https://img.shields.io/badge/ACESSAR%20PORTF%C3%93LIO-FF334B?style=for-the-badge" width="260" alt="Acessar meu portfólio" /></a>
   &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/oeduardomnunes/"><img src="https://img.shields.io/badge/ACESSAR%20LINKEDIN-0A66C2?style=for-the-badge" height="44" alt="Acessar meu LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/oeduardomnunes/"><img src="https://img.shields.io/badge/ACESSAR%20LINKEDIN-0A66C2?style=for-the-badge" width="245" alt="Acessar meu LinkedIn" /></a>
 </p>
 
 <p align="center">
