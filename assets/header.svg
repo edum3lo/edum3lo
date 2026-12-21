@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+  <title id="title">Eduardo Melo — Desenvolvimento web e UX/UI</title>
+  <desc id="desc">Banner preto com detalhes vermelhos, o nome Eduardo Melo e a frase Interfaces bem pensadas. Código com propósito.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#101014"/>
+      <stop offset="1" stop-color="#08080b"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#ef233c" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#ef233c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#ff4258"/>
+      <stop offset="1" stop-color="#8b1128"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#fff" stroke-opacity=".035"/>
+    </pattern>
+    <clipPath id="clip"><rect width="1280" height="360" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1280" height="360" fill="url(#background)"/>
+    <rect x="748" width="532" height="360" fill="url(#grid)"/>
+    <ellipse cx="1110" cy="180" rx="330" ry="280" fill="url(#glow)"/>
+    <path d="M941-70 761 430M1117-70 937 430M1293-70 1113 430" stroke="#ef233c" stroke-opacity=".1" stroke-width="1"/>
+    <rect x="56" y="53" width="28" height="3" rx="1.5" fill="url(#accent)"/>
+    <text x="98" y="60" fill="#acacb7" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="3">EDUM3LO / DESENVOLVIMENTO WEB</text>
+    <text x="56" y="169" fill="#f7f7fa" font-family="Segoe UI, Arial, sans-serif" font-size="76" font-weight="700" letter-spacing="-3">Eduardo Melo<tspan fill="#ff4258">.</tspan></text>
+    <text x="60" y="214" fill="#ff6577" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="3">FRONT-END · UX/UI · FULL STACK</text>
+    <text x="60" y="278" fill="#a9a9b4" font-family="Segoe UI, Arial, sans-serif" font-size="21">Interfaces bem pensadas. Código com propósito.</text>
+    <g transform="translate(956 105)" fill="none" stroke="url(#accent)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m13 22-38 49 38 49M151 22l38 49-38 49M108 2 57 140"/>
+    </g>
+    <circle cx="1217" cy="54" r="4" fill="#ff4258"/>
+    <path d="M60 325h1160" stroke="#ffffff" stroke-opacity=".07"/>
+    <path d="M60 325h128" stroke="url(#accent)" stroke-width="2"/>
+    <rect x=".5" y=".5" width="1279" height="359" rx="23.5" fill="none" stroke="#2b252d"/>
+  </g>
+</svg>
