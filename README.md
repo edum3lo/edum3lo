@@ -2,30 +2,82 @@
   <img src="./assets/hero-em-v3.png" width="100%" alt="Eduardo Melo — Desenvolvedor front-end. React, TypeScript e Next.js. Monograma EM em vidro vermelho e metal escuro." />
 </p>
 
-<p>
-  Engenharia de Software · UFMS
-  &emsp; · &emsp;
-  <a href="https://portfolio-eduardo-melo.vercel.app/"><strong>Portfólio</strong></a>
-  &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/oeduardomnunes/"><strong>LinkedIn</strong></a><br />
+<p align="center">
+  <a href="https://portfolio-eduardo-melo.vercel.app/"><img src="https://img.shields.io/badge/ACESSAR%20PORTF%C3%93LIO-FF334B?style=for-the-badge" height="44" alt="Acessar meu portfólio" /></a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/oeduardomnunes/"><img src="https://img.shields.io/badge/ACESSAR%20LINKEDIN-0A66C2?style=for-the-badge" height="44" alt="Acessar meu LinkedIn" /></a>
+</p>
+
+<p align="center">
+  Engenharia de Software · UFMS<br />
   Formação em Produção Publicitária
 </p>
 
 ---
 
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="32" height="32" alt="" />&nbsp;React
-  &emsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="32" height="32" alt="" />&nbsp;TypeScript
-  &emsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" width="32" height="32" alt="" />&nbsp;Next.js
-  &emsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg" width="32" height="32" alt="" />&nbsp;Vue
-  &emsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="32" height="32" alt="" />&nbsp;Tailwind
-  &emsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" width="32" height="32" alt="" />&nbsp;Figma
-</p>
+## Tecnologias e ferramentas
+
+Tecnologias usadas nos meus projetos e estudos.
+
+### Linguagens e formatos
+
+<p><img src="https://skillicons.dev/icons?i=js,ts,html,css,sass,java,dart,py,php,c,md&amp;theme=dark&amp;perline=7" alt="Linguagens e formatos" /></p>
+
+JavaScript · TypeScript · HTML5 · CSS3 · Sass/SCSS · Java · Dart · Python · PHP · C · SQL · XML · JSON · YAML · Markdown.
+
+### Front-end e interfaces
+
+<p><img src="https://skillicons.dev/icons?i=react,nextjs,vue,tailwind,vuetify&amp;theme=dark&amp;perline=7" alt="Front-end e interfaces" /></p>
+
+React · Next.js · Vue.js · Preact · Tailwind CSS · Vuetify · shadcn/ui · Base UI · Radix UI · Lucide · Material Design Icons · Embla Carousel · React Day Picker · React Resizable Panels · Input OTP · cmdk · next-themes · class-variance-authority · clsx · tailwind-merge · date-fns.
+
+### Estado, rotas e formulários
+
+<p><img src="https://skillicons.dev/icons?i=pinia&amp;theme=dark&amp;perline=7" alt="Estado, rotas e formulários" /></p>
+
+Pinia · Zustand · TanStack Query · React Router · Vue Router · React Hook Form · Zod.
+
+### Animação, 3D e gráficos
+
+<p><img src="https://skillicons.dev/icons?i=threejs&amp;theme=dark&amp;perline=7" alt="Animação, 3D e gráficos" /></p>
+
+Framer Motion / Motion · Lenis · ScrollReveal · Three.js · React Three Fiber · Drei · Apache ECharts · Recharts · D3.js · PixiJS · Tween.js.
+
+### Back-end, bancos de dados e autenticação
+
+<p><img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,postgres,sqlite,prisma,supabase&amp;theme=dark&amp;perline=7" alt="Back-end, bancos de dados e autenticação" /></p>
+
+Node.js · NestJS · Express · CakePHP · PostgreSQL · SQLite · Prisma ORM · Supabase · Supabase Auth · Supabase Storage · Keycloak · JWT · Passport · bcrypt / bcryptjs · RxJS · Helmet · class-validator · class-transformer · APIs REST · Swagger / OpenAPI.
+
+### Desenvolvimento mobile
+
+<p><img src="https://skillicons.dev/icons?i=flutter,gradle&amp;theme=dark&amp;perline=7" alt="Desenvolvimento mobile" /></p>
+
+Flutter · Android SDK · AndroidX · Material Components · Room · Glide · Google Maps SDK / google_maps_flutter · Gradle (Kotlin DSL) · Google Fonts · Cupertino Icons.
+
+### Integrações e processamento de arquivos
+
+OpenAI API / SDK · Vision e OCR · PDF Parse · JSZip · FileSaver.js · Web Share API · QR Code / qrcode.react · next/og · Satori · Sharp · Netlify CMS.
+
+### Testes e qualidade
+
+<p><img src="https://skillicons.dev/icons?i=vitest,jest,cypress&amp;theme=dark&amp;perline=7" alt="Testes e qualidade" /></p>
+
+Vitest · Jest · Cypress · React Testing Library · Vue Test Utils · Node.js Test Runner · Pytest · pytest-cov · PHPUnit · JUnit · Espresso · Flutter Test · jsdom · ESLint · Prettier · Pylint · Oxlint · Oxfmt · PHP_CodeSniffer.
+
+### Build, infraestrutura e publicação
+
+<p><img src="https://skillicons.dev/icons?i=vite,npm,docker,nginx,git,githubactions,vercel,cloudflare&amp;theme=dark&amp;perline=7" alt="Build, infraestrutura e publicação" /></p>
+
+Vite · Vinext · Create React App / react-scripts · Webpack · esbuild · PostCSS · Autoprefixer · npm / npm Workspaces · Composer · Docker · Docker Compose · Nginx · Git · GitHub · GitHub Actions · GitHub Pages · Vercel · Render · Cloudflare Workers · Wrangler · Cloudflare Turnstile.
+
+### Design, documentação e busca
+
+<p><img src="https://skillicons.dev/icons?i=figma&amp;theme=dark&amp;perline=7" alt="Design, documentação e busca" /></p>
+
+Figma · Quartz · Mermaid · Remark · Rehype · Shiki · KaTeX · MathJax · FlexSearch.
+
+[Inventário técnico completo de bibliotecas e dependências](./TECHNOLOGIES.md).
 
 ---
 
