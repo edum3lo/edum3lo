@@ -17,67 +17,92 @@
 
 ## Tecnologias e ferramentas
 
-Tecnologias usadas nos meus projetos e estudos.
+### Linguagens
 
-### Linguagens e formatos
+<p>
+  <img src="https://skillicons.dev/icons?i=html&amp;theme=dark" width="48" height="48" alt="HTML5" title="HTML5" />
+  <img src="https://skillicons.dev/icons?i=css&amp;theme=dark" width="48" height="48" alt="CSS3" title="CSS3" />
+  <img src="https://skillicons.dev/icons?i=js&amp;theme=dark" width="48" height="48" alt="JavaScript" title="JavaScript" />
+  <img src="https://skillicons.dev/icons?i=ts&amp;theme=dark" width="48" height="48" alt="TypeScript" title="TypeScript" />
+  <img src="https://skillicons.dev/icons?i=sass&amp;theme=dark" width="48" height="48" alt="Sass" title="Sass" />
+  <img src="https://skillicons.dev/icons?i=java&amp;theme=dark" width="48" height="48" alt="Java" title="Java" />
+  <img src="https://skillicons.dev/icons?i=dart&amp;theme=dark" width="48" height="48" alt="Dart" title="Dart" />
+  <img src="https://skillicons.dev/icons?i=py&amp;theme=dark" width="48" height="48" alt="Python" title="Python" />
+  <img src="https://skillicons.dev/icons?i=php&amp;theme=dark" width="48" height="48" alt="PHP" title="PHP" />
+  <img src="https://skillicons.dev/icons?i=c&amp;theme=dark" width="48" height="48" alt="C" title="C" />
+</p>
 
-<p><img src="https://skillicons.dev/icons?i=js,ts,html,css,sass,java,dart,py,php,c,md&amp;theme=dark&amp;perline=7" alt="Linguagens e formatos" /></p>
+### Front-end
 
-JavaScript · TypeScript · HTML5 · CSS3 · Sass/SCSS · Java · Dart · Python · PHP · C · SQL · XML · JSON · YAML · Markdown.
+<p>
+  <img src="https://skillicons.dev/icons?i=react&amp;theme=dark" width="48" height="48" alt="React" title="React" />
+  <img src="https://skillicons.dev/icons?i=nextjs&amp;theme=dark" width="48" height="48" alt="Next.js" title="Next.js" />
+  <img src="https://skillicons.dev/icons?i=vue&amp;theme=dark" width="48" height="48" alt="Vue.js" title="Vue.js" />
+  <img src="https://skillicons.dev/icons?i=tailwind&amp;theme=dark" width="48" height="48" alt="Tailwind CSS" title="Tailwind CSS" />
+  <img src="https://skillicons.dev/icons?i=vuetify&amp;theme=dark" width="48" height="48" alt="Vuetify" title="Vuetify" />
+  <img src="https://skillicons.dev/icons?i=pinia&amp;theme=dark" width="48" height="48" alt="Pinia" title="Pinia" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/zustand/zustand-original.svg" width="48" height="48" alt="Zustand" title="Zustand" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/reactrouter/reactrouter-original.svg" width="48" height="48" alt="React Router" title="React Router" />
+  <img src="./assets/icons/motion-light.svg#gh-dark-mode-only" width="48" height="48" alt="Motion" title="Motion" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/motion/motion-original.svg#gh-light-mode-only" width="48" height="48" alt="Motion" title="Motion" />
+  <img src="./assets/icons/shadcn-light.svg#gh-dark-mode-only" width="48" height="48" alt="shadcn/ui" title="shadcn/ui" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/shadcn/shadcn-original.svg#gh-light-mode-only" width="48" height="48" alt="shadcn/ui" title="shadcn/ui" />
+  <img src="https://skillicons.dev/icons?i=threejs&amp;theme=dark" width="48" height="48" alt="Three.js" title="Three.js" />
+  <img src="https://skillicons.dev/icons?i=d3&amp;theme=dark" width="48" height="48" alt="D3.js" title="D3.js" />
+</p>
 
-### Front-end e interfaces
+### Back-end e dados
 
-<p><img src="https://skillicons.dev/icons?i=react,nextjs,vue,tailwind,vuetify&amp;theme=dark&amp;perline=7" alt="Front-end e interfaces" /></p>
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs&amp;theme=dark" width="48" height="48" alt="Node.js" title="Node.js" />
+  <img src="https://skillicons.dev/icons?i=nestjs&amp;theme=dark" width="48" height="48" alt="NestJS" title="NestJS" />
+  <img src="https://skillicons.dev/icons?i=express&amp;theme=dark" width="48" height="48" alt="Express" title="Express" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cakephp/cakephp-original.svg" width="48" height="48" alt="CakePHP" title="CakePHP" />
+  <img src="https://skillicons.dev/icons?i=postgres&amp;theme=dark" width="48" height="48" alt="PostgreSQL" title="PostgreSQL" />
+  <img src="https://skillicons.dev/icons?i=sqlite&amp;theme=dark" width="48" height="48" alt="SQLite" title="SQLite" />
+  <img src="https://skillicons.dev/icons?i=prisma&amp;theme=dark" width="48" height="48" alt="Prisma" title="Prisma" />
+  <img src="https://skillicons.dev/icons?i=supabase&amp;theme=dark" width="48" height="48" alt="Supabase" title="Supabase" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swagger/swagger-original.svg" width="48" height="48" alt="Swagger / OpenAPI" title="Swagger / OpenAPI" />
+</p>
 
-React · Next.js · Vue.js · Preact · Tailwind CSS · Vuetify · shadcn/ui · Base UI · Radix UI · Lucide · Material Design Icons · Embla Carousel · React Day Picker · React Resizable Panels · Input OTP · cmdk · next-themes · class-variance-authority · clsx · tailwind-merge · date-fns.
+### Mobile
 
-### Estado, rotas e formulários
-
-<p><img src="https://skillicons.dev/icons?i=pinia&amp;theme=dark&amp;perline=7" alt="Estado, rotas e formulários" /></p>
-
-Pinia · Zustand · TanStack Query · React Router · Vue Router · React Hook Form · Zod.
-
-### Animação, 3D e gráficos
-
-<p><img src="https://skillicons.dev/icons?i=threejs&amp;theme=dark&amp;perline=7" alt="Animação, 3D e gráficos" /></p>
-
-Framer Motion / Motion · Lenis · ScrollReveal · Three.js · React Three Fiber · Drei · Apache ECharts · Recharts · D3.js · PixiJS · Tween.js.
-
-### Back-end, bancos de dados e autenticação
-
-<p><img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,postgres,sqlite,prisma,supabase&amp;theme=dark&amp;perline=7" alt="Back-end, bancos de dados e autenticação" /></p>
-
-Node.js · NestJS · Express · CakePHP · PostgreSQL · SQLite · Prisma ORM · Supabase · Supabase Auth · Supabase Storage · Keycloak · JWT · Passport · bcrypt / bcryptjs · RxJS · Helmet · class-validator · class-transformer · APIs REST · Swagger / OpenAPI.
-
-### Desenvolvimento mobile
-
-<p><img src="https://skillicons.dev/icons?i=flutter,gradle&amp;theme=dark&amp;perline=7" alt="Desenvolvimento mobile" /></p>
-
-Flutter · Android SDK · AndroidX · Material Components · Room · Glide · Google Maps SDK / google_maps_flutter · Gradle (Kotlin DSL) · Google Fonts · Cupertino Icons.
-
-### Integrações e processamento de arquivos
-
-OpenAI API / SDK · Vision e OCR · PDF Parse · JSZip · FileSaver.js · Web Share API · QR Code / qrcode.react · next/og · Satori · Sharp · Netlify CMS.
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter&amp;theme=dark" width="48" height="48" alt="Flutter" title="Flutter" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/android/android-original.svg" width="48" height="48" alt="Android" title="Android" />
+  <img src="https://skillicons.dev/icons?i=gradle&amp;theme=dark" width="48" height="48" alt="Gradle" title="Gradle" />
+</p>
 
 ### Testes e qualidade
 
-<p><img src="https://skillicons.dev/icons?i=vitest,jest,cypress&amp;theme=dark&amp;perline=7" alt="Testes e qualidade" /></p>
+<p>
+  <img src="https://skillicons.dev/icons?i=vitest&amp;theme=dark" width="48" height="48" alt="Vitest" title="Vitest" />
+  <img src="https://skillicons.dev/icons?i=jest&amp;theme=dark" width="48" height="48" alt="Jest" title="Jest" />
+  <img src="https://skillicons.dev/icons?i=cypress&amp;theme=dark" width="48" height="48" alt="Cypress" title="Cypress" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytest/pytest-original.svg" width="48" height="48" alt="Pytest" title="Pytest" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/junit/junit-original.svg" width="48" height="48" alt="JUnit" title="JUnit" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/eslint/eslint-original.svg" width="48" height="48" alt="ESLint" title="ESLint" />
+</p>
 
-Vitest · Jest · Cypress · React Testing Library · Vue Test Utils · Node.js Test Runner · Pytest · pytest-cov · PHPUnit · JUnit · Espresso · Flutter Test · jsdom · ESLint · Prettier · Pylint · Oxlint · Oxfmt · PHP_CodeSniffer.
+### Ferramentas e deploy
 
-### Build, infraestrutura e publicação
+<p>
+  <img src="https://skillicons.dev/icons?i=git&amp;theme=dark" width="48" height="48" alt="Git" title="Git" />
+  <img src="https://skillicons.dev/icons?i=github&amp;theme=dark" width="48" height="48" alt="GitHub" title="GitHub" />
+  <img src="https://skillicons.dev/icons?i=githubactions&amp;theme=dark" width="48" height="48" alt="GitHub Actions" title="GitHub Actions" />
+  <img src="https://skillicons.dev/icons?i=docker&amp;theme=dark" width="48" height="48" alt="Docker" title="Docker" />
+  <img src="https://skillicons.dev/icons?i=nginx&amp;theme=dark" width="48" height="48" alt="Nginx" title="Nginx" />
+  <img src="https://skillicons.dev/icons?i=vite&amp;theme=dark" width="48" height="48" alt="Vite" title="Vite" />
+  <img src="https://skillicons.dev/icons?i=npm&amp;theme=dark" width="48" height="48" alt="npm" title="npm" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/composer/composer-original.svg" width="48" height="48" alt="Composer" title="Composer" />
+  <img src="https://skillicons.dev/icons?i=webpack&amp;theme=dark" width="48" height="48" alt="Webpack" title="Webpack" />
+  <img src="https://skillicons.dev/icons?i=vercel&amp;theme=dark" width="48" height="48" alt="Vercel" title="Vercel" />
+  <img src="https://skillicons.dev/icons?i=cloudflare&amp;theme=dark" width="48" height="48" alt="Cloudflare" title="Cloudflare" />
+  <img src="https://skillicons.dev/icons?i=figma&amp;theme=dark" width="48" height="48" alt="Figma" title="Figma" />
+  <img src="https://skillicons.dev/icons?i=md&amp;theme=dark" width="48" height="48" alt="Markdown" title="Markdown" />
+</p>
 
-<p><img src="https://skillicons.dev/icons?i=vite,npm,docker,nginx,git,githubactions,vercel,cloudflare&amp;theme=dark&amp;perline=7" alt="Build, infraestrutura e publicação" /></p>
-
-Vite · Vinext · Create React App / react-scripts · Webpack · esbuild · PostCSS · Autoprefixer · npm / npm Workspaces · Composer · Docker · Docker Compose · Nginx · Git · GitHub · GitHub Actions · GitHub Pages · Vercel · Render · Cloudflare Workers · Wrangler · Cloudflare Turnstile.
-
-### Design, documentação e busca
-
-<p><img src="https://skillicons.dev/icons?i=figma&amp;theme=dark&amp;perline=7" alt="Design, documentação e busca" /></p>
-
-Figma · Quartz · Mermaid · Remark · Rehype · Shiki · KaTeX · MathJax · FlexSearch.
-
-[Inventário técnico completo de bibliotecas e dependências](./TECHNOLOGIES.md).
+[Inventário completo](./TECHNOLOGIES.md)
 
 ---
 
