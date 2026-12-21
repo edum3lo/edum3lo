@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Eduardo Melo — Desenvolvedor front-end. React, TypeScript e Next.js. Engenharia de Software na UFMS." />
+  <img src="https://raw.githubusercontent.com/edum3lo/edum3lo/f1b65997644074cbc0fbbbeabbb4e851cb794907/assets/header.svg" width="100%" alt="Eduardo Melo — Desenvolvedor front-end. React, TypeScript e Next.js. Engenharia de Software na UFMS." />
 </p>
 
 <p align="center">
