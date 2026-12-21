@@ -43,10 +43,14 @@
   <img src="https://skillicons.dev/icons?i=pinia&amp;theme=dark" width="48" height="48" alt="Pinia" title="Pinia" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/zustand/zustand-original.svg" width="48" height="48" alt="Zustand" title="Zustand" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/reactrouter/reactrouter-original.svg" width="48" height="48" alt="React Router" title="React Router" />
-  <img src="./assets/icons/motion-light.svg#gh-dark-mode-only" width="48" height="48" alt="Motion" title="Motion" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/motion/motion-original.svg#gh-light-mode-only" width="48" height="48" alt="Motion" title="Motion" />
-  <img src="./assets/icons/shadcn-light.svg#gh-dark-mode-only" width="48" height="48" alt="shadcn/ui" title="shadcn/ui" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/shadcn/shadcn-original.svg#gh-light-mode-only" width="48" height="48" alt="shadcn/ui" title="shadcn/ui" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/motion-light.svg" />
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/motion/motion-original.svg" width="48" height="48" alt="Motion" title="Motion" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/shadcn-light.svg" />
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/shadcn/shadcn-original.svg" width="48" height="48" alt="shadcn/ui" title="shadcn/ui" />
+  </picture>
   <img src="https://skillicons.dev/icons?i=threejs&amp;theme=dark" width="48" height="48" alt="Three.js" title="Three.js" />
   <img src="https://skillicons.dev/icons?i=d3&amp;theme=dark" width="48" height="48" alt="D3.js" title="D3.js" />
 </p>
